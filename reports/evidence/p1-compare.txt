@@ -1,0 +1,23 @@
+OK   GET / 200
+DIFF GET /health status 200 -> 200 | keys - ['db_path', 'debug', 'secret_key'] + []
+OK   GET /produtos 200
+OK   GET /produtos/1 200
+OK   GET /produtos/999 404
+OK   GET /produtos/busca 200
+OK   POST /produtos 201
+OK   POST /produtos invalid 400
+OK   PUT /produtos/1 200
+DIFF GET /usuarios status 200 -> 200 | keys - ['dados.[].senha'] + []
+DIFF GET /usuarios/1 status 200 -> 200 | keys - ['dados.senha'] + []
+OK   POST /usuarios 201
+OK   POST /login ok 200
+OK   POST /login bad 401
+OK   POST /pedidos 201
+OK   GET /pedidos 200
+OK   GET /pedidos/usuario/1 200
+OK   PUT /pedidos/1/status 200
+OK   GET /relatorios/vendas 200
+OK   POST /admin/query 200
+OK   DELETE /produtos/3 200
+OK   POST /admin/reset-db 200
+DIFFS: 3 of 22

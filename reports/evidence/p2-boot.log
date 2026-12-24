@@ -1,0 +1,8 @@
+
+> desafio-arquitetura-ia-boilerplate@1.0.0 start
+> node src/app.js
+
+2026-11-02T19:38:21.511Z [INFO] Frankenstein LMS rodando na porta 3000...
+2026-11-02T19:38:21.875Z [INFO] Processando pagamento {"cardLast4":"4444"}
+2026-11-02T19:38:21.917Z [INFO] Processando pagamento {"cardLast4":"4999"}
+2026-11-02T19:38:21.919Z [INFO] Processando pagamento {"cardLast4":"4444"}

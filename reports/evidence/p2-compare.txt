@@ -1,0 +1,8 @@
+OK   POST /api/checkout bad 400
+OK   POST /api/checkout course404 404
+OK   POST /api/checkout ok 200
+OK   POST /api/checkout existing 200
+OK   POST /api/checkout denied 400
+OK   GET /api/admin/financial-report 200
+OK   DELETE /api/users/1 200
+DIFFS: 0 of 7

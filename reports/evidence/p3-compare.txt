@@ -1,0 +1,26 @@
+OK   GET / 200
+OK   GET /health 200
+OK   GET /tasks 200
+OK   GET /tasks/1 200
+OK   GET /tasks/999 404
+OK   GET /tasks/search 200
+OK   GET /tasks/stats 200
+OK   POST /tasks 201
+OK   POST /tasks invalid 400
+OK   PUT /tasks/1 200
+OK   GET /users 200
+DIFF GET /users/1 status 200 -> 200 | keys - ['password'] + []
+OK   GET /users/1/tasks 200
+DIFF POST /users status 201 -> 201 | keys - ['password'] + []
+DIFF PUT /users/2 status 200 -> 200 | keys - ['password'] + []
+DIFF POST /login ok status 200 -> 200 | keys - ['user.password'] + []
+OK   POST /login bad 401
+OK   GET /reports/summary 200
+OK   GET /reports/user/1 200
+OK   GET /categories 200
+OK   POST /categories 201
+OK   PUT /categories/1 200
+OK   DELETE /categories/5 200
+OK   DELETE /tasks/2 200
+OK   DELETE /users/3 200
+DIFFS: 4 of 25

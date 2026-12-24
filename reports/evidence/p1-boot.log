@@ -1,0 +1,46 @@
+2026-11-02 16:35:53,217 INFO __main__: Servidor iniciado em http://localhost:5000
+ * Serving Flask app 'src.app'
+ * Debug mode: off
+2026-11-02 16:35:53,226 INFO werkzeug: WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.112:5000
+2026-11-02 16:35:53,226 INFO werkzeug: Press CTRL+C to quit
+2026-11-02 16:35:53,529 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:35:53] "GET /health HTTP/1.1" 200 -
+2026-11-02 16:35:53,771 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:35:53] "POST /admin/reset-db HTTP/1.1" 401 -
+2026-11-02 16:35:54,017 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:35:54] "POST /admin/query HTTP/1.1" 401 -
+2026-11-02 16:35:54,264 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:35:54] "POST /admin/query HTTP/1.1" 401 -
+2026-11-02 16:35:56,442 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:35:56] "GET / HTTP/1.1" 200 -
+2026-11-02 16:35:58,475 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:35:58] "GET /health HTTP/1.1" 200 -
+2026-11-02 16:36:00,543 INFO src.controllers.produto_controller: Listando 10 produtos
+2026-11-02 16:36:00,544 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:36:00] "GET /produtos HTTP/1.1" 200 -
+2026-11-02 16:36:02,591 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:36:02] "GET /produtos/1 HTTP/1.1" 200 -
+2026-11-02 16:36:04,626 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:36:04] "GET /produtos/999 HTTP/1.1" 404 -
+2026-11-02 16:36:06,661 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:36:06] "GET /produtos/busca?q=Mouse&categoria=informatica&preco_min=10&preco_max=500 HTTP/1.1" 200 -
+2026-11-02 16:36:08,739 INFO src.controllers.produto_controller: Produto criado com ID: 11
+2026-11-02 16:36:08,740 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:36:08] "POST /produtos HTTP/1.1" 201 -
+2026-11-02 16:36:10,786 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:36:10] "POST /produtos HTTP/1.1" 400 -
+2026-11-02 16:36:12,865 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:36:12] "PUT /produtos/1 HTTP/1.1" 200 -
+2026-11-02 16:36:14,930 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:36:14] "GET /usuarios HTTP/1.1" 200 -
+2026-11-02 16:36:16,995 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:36:16] "GET /usuarios/1 HTTP/1.1" 200 -
+2026-11-02 16:36:19,124 INFO src.controllers.usuario_controller: Usuário criado id=4
+2026-11-02 16:36:19,124 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:36:19] "POST /usuarios HTTP/1.1" 201 -
+2026-11-02 16:36:21,244 INFO src.controllers.usuario_controller: Login bem-sucedido id=1
+2026-11-02 16:36:21,244 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:36:21] "POST /login HTTP/1.1" 200 -
+2026-11-02 16:36:23,348 INFO src.controllers.usuario_controller: Login falhou
+2026-11-02 16:36:23,349 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:36:23] "POST /login HTTP/1.1" 401 -
+2026-11-02 16:36:25,447 INFO src.controllers.pedido_controller: Pedido 1 criado para usuario 1 (notificações e-mail/SMS/push enfileiradas)
+2026-11-02 16:36:25,448 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:36:25] "POST /pedidos HTTP/1.1" 201 -
+2026-11-02 16:36:27,504 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:36:27] "GET /pedidos HTTP/1.1" 200 -
+2026-11-02 16:36:29,557 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:36:29] "GET /pedidos/usuario/1 HTTP/1.1" 200 -
+2026-11-02 16:36:31,624 INFO src.controllers.pedido_controller: Pedido 1 aprovado: preparar envio
+2026-11-02 16:36:31,625 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:36:31] "PUT /pedidos/1/status HTTP/1.1" 200 -
+2026-11-02 16:36:33,684 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:36:33] "GET /relatorios/vendas HTTP/1.1" 200 -
+2026-11-02 16:36:35,718 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:36:35] "POST /admin/query HTTP/1.1" 200 -
+2026-11-02 16:36:37,781 INFO src.controllers.produto_controller: Produto 3 deletado
+2026-11-02 16:36:37,782 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:36:37] "DELETE /produtos/3 HTTP/1.1" 200 -
+2026-11-02 16:36:39,881 WARNING src.controllers.admin_controller: Banco de dados resetado via /admin/reset-db
+2026-11-02 16:36:39,882 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:36:39] "POST /admin/reset-db HTTP/1.1" 200 -
+2026-11-02 16:36:40,186 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:36:40] "GET /health HTTP/1.1" 200 -
+2026-11-02 16:36:40,418 INFO src.controllers.usuario_controller: Login falhou
+2026-11-02 16:36:40,418 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:36:40] "POST /login HTTP/1.1" 401 -

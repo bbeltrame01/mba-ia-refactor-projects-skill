@@ -1,0 +1,42 @@
+ * Serving Flask app 'app'
+ * Debug mode: off
+2026-11-02 16:41:59,836 INFO werkzeug: WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.112:5000
+2026-11-02 16:41:59,836 INFO werkzeug: Press CTRL+C to quit
+2026-11-02 16:42:00,112 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:42:00] "GET /health HTTP/1.1" 200 -
+2026-11-02 16:42:00,360 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:42:00] "GET /reports/summary HTTP/1.1" 401 -
+2026-11-02 16:42:00,594 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:42:00] "GET /reports/user/1 HTTP/1.1" 401 -
+2026-11-02 16:42:00,841 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:42:00] "DELETE /users/3 HTTP/1.1" 401 -
+2026-11-02 16:42:03,022 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:42:03] "GET / HTTP/1.1" 200 -
+2026-11-02 16:42:05,056 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:42:05] "GET /health HTTP/1.1" 200 -
+2026-11-02 16:42:07,128 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:42:07] "GET /tasks HTTP/1.1" 200 -
+2026-11-02 16:42:09,170 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:42:09] "GET /tasks/1 HTTP/1.1" 200 -
+2026-11-02 16:42:11,232 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:42:11] "GET /tasks/999 HTTP/1.1" 404 -
+2026-11-02 16:42:13,270 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:42:13] "GET /tasks/search?q=bug&status=pending&priority=1 HTTP/1.1" 200 -
+2026-11-02 16:42:15,336 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:42:15] "GET /tasks/stats HTTP/1.1" 200 -
+2026-11-02 16:42:17,436 INFO controllers.task_controller: Task criada: 11
+2026-11-02 16:42:17,437 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:42:17] "POST /tasks HTTP/1.1" 201 -
+2026-11-02 16:42:19,487 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:42:19] "POST /tasks HTTP/1.1" 400 -
+2026-11-02 16:42:21,566 INFO controllers.task_controller: Task atualizada: 1
+2026-11-02 16:42:21,566 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:42:21] "PUT /tasks/1 HTTP/1.1" 200 -
+2026-11-02 16:42:23,633 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:42:23] "GET /users HTTP/1.1" 200 -
+2026-11-02 16:42:25,684 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:42:25] "GET /users/1 HTTP/1.1" 200 -
+2026-11-02 16:42:27,728 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:42:27] "GET /users/1/tasks HTTP/1.1" 200 -
+2026-11-02 16:42:29,846 INFO controllers.user_controller: Usuário criado: 4
+2026-11-02 16:42:29,846 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:42:29] "POST /users HTTP/1.1" 201 -
+2026-11-02 16:42:31,934 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:42:31] "PUT /users/2 HTTP/1.1" 200 -
+2026-11-02 16:42:34,037 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:42:34] "POST /login HTTP/1.1" 200 -
+2026-11-02 16:42:36,132 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:42:36] "POST /login HTTP/1.1" 401 -
+2026-11-02 16:42:38,181 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:42:38] "GET /reports/summary HTTP/1.1" 200 -
+2026-11-02 16:42:40,218 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:42:40] "GET /reports/user/1 HTTP/1.1" 200 -
+2026-11-02 16:42:42,253 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:42:42] "GET /categories HTTP/1.1" 200 -
+2026-11-02 16:42:44,352 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:42:44] "POST /categories HTTP/1.1" 201 -
+2026-11-02 16:42:46,427 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:42:46] "PUT /categories/1 HTTP/1.1" 200 -
+2026-11-02 16:42:48,515 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:42:48] "DELETE /categories/5 HTTP/1.1" 200 -
+2026-11-02 16:42:50,607 INFO controllers.task_controller: Task deletada: 2
+2026-11-02 16:42:50,608 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:42:50] "DELETE /tasks/2 HTTP/1.1" 200 -
+2026-11-02 16:42:52,676 INFO controllers.user_controller: Usuário deletado: 3
+2026-11-02 16:42:52,677 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:42:52] "DELETE /users/3 HTTP/1.1" 200 -
+2026-11-02 16:42:53,048 INFO werkzeug: 127.0.0.1 - - [02/Nov/2026 16:42:53] "POST /login HTTP/1.1" 200 -
